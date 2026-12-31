@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#050b14">
+<title>BOBBY — Personal AI</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div class="app-shell">
+  <aside class="sidebar" id="sidebar">
+    <div class="brand"><div class="brand-orb">B</div><div><b>BOBBY</b><small>PERSONAL AI SYSTEM</small></div></div>
+    <button class="new-chat" id="newChat">＋ New conversation</button>
+    <div class="side-label">SYSTEM</div>
+    <div class="side-item"><span class="dot"></span> AI core <span class="side-state" id="statusText">Checking</span></div>
+    <div class="side-item">◷ <span id="clock">--:--</span></div>
+    <div class="side-bottom">
+      <div class="side-label">PREFERENCES</div>
+      <label class="toggle-row"><span>Speak replies</span><input type="checkbox" id="speakToggle" checked></label>
+      <label class="toggle-row"><span>Auto-scroll</span><input type="checkbox" id="scrollToggle" checked></label>
+      <button class="clear-btn" id="clearChat">Clear this chat</button>
+      <small class="privacy-note">Your API key stays on the server.</small>
+    </div>
+  </aside>
+
+  <main class="main">
+    <header class="topbar">
+      <button class="menu-btn" id="menuBtn" aria-label="Menu">☰</button>
+      <div><div class="top-title">BOBBY <span class="online-dot"></span></div><small id="modelLabel">AI SYSTEM · CONNECTING</small></div>
+      <div class="top-actions"><span class="secure">⌑ SECURE SESSION</span></div>
+    </header>
+
+    <section class="welcome" id="welcome">
+      <div class="core-wrap"><div class="core-ring ring-one"></div><div class="core-ring ring-two"></div><div class="core">B</div></div>
+      <div class="eyebrow">PERSONAL ARTIFICIAL INTELLIGENCE</div>
+      <h1>At your service.</h1>
+      <p>Ask me anything. Type a message or tap the microphone. Try “Hey Bobby, add 25 and 30”.</p>
+      <div class="suggestions">
+        <button class="suggestion" data-prompt="Introduce yourself as BOBBY.">✦ <span>Introduce yourself</span></button>
+        <button class="suggestion" data-prompt="Explain artificial intelligence in simple Telugu and English.">⌘ <span>Learn something</span></button>
+        <button class="suggestion" data-prompt="Help me make a daily learning plan for web development.">◷ <span>Plan my day</span></button>
+      </div>
+    </section>
+
+    <section class="messages" id="messages" aria-live="polite"></section>
+
+    <div class="composer-wrap">
+      <div class="listening" id="listening" hidden>● Listening… say “Hey Bobby” followed by your request</div>
+      <form class="composer" id="chatForm">
+        <select id="voiceLanguage" class="voice-language" aria-label="Voice recognition language" title="Voice language"><option value="en-IN">EN</option><option value="te-IN">తెలుగు</option></select>
+        <button type="button" class="icon-btn mic-btn" id="micBtn" title="Voice input">🎙</button>
+        <textarea id="messageInput" rows="1" maxlength="10000" placeholder="Message BOBBY…" aria-label="Message BOBBY"></textarea>
+        <button type="submit" class="send-btn" id="sendBtn" aria-label="Send message">➤</button>
+      </form>
+      <div class="composer-foot"><span>BOBBY can make mistakes. Verify important information.</span><span>ENTER to send · SHIFT + ENTER for new line</span></div>
+    </div>
+  </main>
+</div>
+<script src="/static/app.js"></script>
+</body>
+</html>
