@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080d18">
+  <title>BOBBY AI</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main class="app">
+    <header>
+      <div class="orb">B</div>
+      <div><h1>BOBBY</h1><p>Your AI chat assistant</p></div>
+      <span class="status">ONLINE</span>
+    </header>
+    <section id="chat" class="chat" aria-live="polite">
+      <div class="bubble bot">Hello! I am BOBBY. Ask me anything in Telugu or English.</div>
+    </section>
+    <div class="tools">
+      <label for="language">Voice language</label>
+      <select id="language">
+        <option value="en-IN">English (India)</option>
+        <option value="te-IN">Telugu (India)</option>
+      </select>
+      <label class="toggle"><input id="speak" type="checkbox" checked> Speak replies</label>
+    </div>
+    <form id="form">
+      <textarea id="message" rows="2" placeholder="Message BOBBY..." aria-label="Message BOBBY"></textarea>
+      <div class="actions">
+        <button type="button" id="mic" class="secondary">🎙 Voice</button>
+        <button type="submit" id="send">Send ➤</button>
+      </div>
+    </form>
+    <p id="hint">Voice input needs browser microphone permission and a supported browser.</p>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>
